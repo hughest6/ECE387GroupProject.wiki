@@ -18,29 +18,37 @@ Ross Cortino and Malcolm Smitherman will start by working with the accelerometer
 - Friday March 15, 2019
 
     Preliminary Design for Prototype
+
     Determine Microcontroller needed
+
     Sensor Placement
+
     Sensors Ordered/Order List
 
 - Friday March 22, 2019
 
     Improving Design/CAD Drawings
+
     Sensors Procured
 
 - Friday April 5, 2019
 
     Reading Data for Sensors
+
     Order List for Mitt Construction
+
     Calculate Total Cost of Prototype
 
 - Friday April 26, 2019
 
     Final Prototype Built
+
     Begin Report and Final Debugging
 
 - Friday May 10, 2019
 
     Complete Debugging and Troubleshooting
+
     Project Report
 
 
