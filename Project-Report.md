@@ -28,6 +28,13 @@ Important Pins
 
 ![Hardware Diagram](https://github.com/hughest6/ECE387GroupProject/blob/master/Smart%20Belt%20Wiring%20Diagram%20.jpg)
 
+The original design for the Smart Belt only included the Raspberry Pi, an accelerometer, the pressure sensors, and a power source. The flaw with this design was that it did not account for the analog output of the FlexiForce pressure sensor, which could not be read directly by the Raspberry Pi without an external ADC. This problem was solved by incorporating an Arduino Uno into the design, taking in the analog data and sending it in digital form to the Pi.
+
+The Raspberry Pi serves as the brain of the belt. As shown above, it takes data from both the Arduino and the Accelerometer. All calculations using the data were performed by the Pi. The Pi is powered by a 300 mAh mobile charging pack, with the Pi providing power to the Arduino Uno and all other sensors.
+
+### Software
+
+
 # Results
 
 # Helpful Resources
