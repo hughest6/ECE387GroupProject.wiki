@@ -26,7 +26,7 @@ Important Pins
 
 ### Hardware
 
-
+![Hardware Diagram](https://github.com/hughest6/ECE387GroupProject/blob/master/Smart%20Belt%20Wiring%20Diagram%20.jpg)
 
 # Results
 
