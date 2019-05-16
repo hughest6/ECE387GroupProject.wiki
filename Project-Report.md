@@ -41,6 +41,11 @@ The Raspberry Pi serves as the brain of the belt. As shown above, it takes data 
 
 # Results
 
+
+[Code Demo](https://youtu.be/xL-zxXR8ugY)
+
+[Prototype Demo](https://youtu.be/f9SEsdFBfK4)
+
 # Helpful Resources
 
 # References
