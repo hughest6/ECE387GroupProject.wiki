@@ -36,6 +36,8 @@ The original design for the Smart Belt only included the Raspberry Pi, an accele
 
 The Raspberry Pi serves as the brain of the belt. As shown above, it takes data from both the Arduino and the Accelerometer. All calculations using the data were performed by the Pi. The Pi is powered by a 300 mAh mobile charging pack, with the Pi providing power to the Arduino Uno and all other sensors.
 
+The pressure sensors were slotted into the knuckles of the glove, and the accelerometer was placed on the top of the glove. These were both wired through the sleeve of the shirt and down to the belt.
+
 ### Software
 
 
